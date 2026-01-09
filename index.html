@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Spy X Family | HTML</title>
+
+    <!-- Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Style -->
+    <link rel="stylesheet" href="css/reset.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/header.style.css" />
+    <link rel="stylesheet" href="css/anggota.style.css" />
+    <link rel="stylesheet" href="css/momen.style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <img src="img/1.webp" alt="gambar keluarga forger" />
+        <div class="title">
+          <h1>FORFER FAMILY</h1>
+          <h2>SPY X FAMILY</h2>
+          <p>Belajar mencintai dari Keluarga yang penuh Rahasia</p>
+          <a href="#main">Jelajahi Kemesraan</a>
+        </div>
+      </header>
+
+      <main id="main">
+        <div class="content">
+          <section class="anggota">
+            <h1>Anggota Keluarga</h1>
+            <p>
+              Setiap anggota <strong>Keluarga Forger</strong> punya rahasia
+              masing-masing. Mau tahu?
+            </p>
+
+            <div class="card-container">
+              <div class="card loid" data-member="loid">
+                <img src="img/12.webp" alt="gambar ayah loid" />
+                <div class="desc">
+                  <h2>Loid Forger</h2>
+                  <p>Ayah penyayang dengan misi dunia.</p>
+                </div>
+              </div>
+
+              <div class="card yor" data-member="yor">
+                <img src="img/10.webp" alt="gambar ibu yor" />
+                <div class="desc">
+                  <h2>Yor Forger</h2>
+                  <p>Ibu lembut dengan tangan mematikan.</p>
+                </div>
+              </div>
+
+              <div class="card anya" data-member="anya">
+                <img src="img/18.webp" alt="gambar anak Anya" />
+                <div class="desc">
+                  <h2>Anya Forger</h2>
+                  <p>Anak kecil yang tahu segalanya.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <section class="momen">
+            <h1>Momen Kemesraan</h1>
+            <p>
+              Dibalik rahasia yang mereka jaga, <br />
+              Mereka tetaplah Keluarga yang mesra.
+            </p>
+
+            <div class="card-container">
+              <div class="card sekolah">
+                <img src="img/3.webp" alt="gambar pergi ke sekolah bersama" />
+                <div class="desc">
+                  <h3>Pergi ke Sekolah bersama</h3>
+                  <p>Mendaftarkan Anya ke sekolah.</p>
+                </div>
+              </div>
+
+              <div class="card belanja">
+                <img
+                  src="img/2.webp"
+                  alt="gambar anya tertidur setelah berbelanja dengan ayah"
+                />
+                <div class="desc">
+                  <h3>Pergi Belanja</h3>
+                  <p>Anya tertidur dipelukan Ayah Loid, sepulang belanja.</p>
+                </div>
+              </div>
+
+              <div class="card culik">
+                <img src="img/6.webp" alt="gambar pergi ke sekolah bersama" />
+                <div class="desc">
+                  <h3>Anya Diculik</h3>
+                  <p>Anya gembira saat diselamatkan Ibu Yor dari penculik.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <footer>
+            <h1>🤭 Rahasia...</h1>
+            <em>
+              Dari mereka, Kita bisa belajar. <br />
+              Bahwa untuk menjadi Keluarga Bahagia. <br />
+              Dibutuhkan komunikasi dan pengertian.
+            </em>
+          </footer>
+        </div>
+      </main>
+
+      <!-- Modal for Card Section Anggota -->
+      <div class="modal-overlay" id="modal">
+        <div class="modal-content">
+          <button class="close-btn">✕</button>
+          <img id="modal-img" />
+          <div class="desc">
+            <h2 id="modal-name"></h2>
+            <p id="modal-role"></p>
+            <!--(Lock icon) Rahasia -->
+            <div class="lock">
+              <svg
+                width="30"
+                height="30"
+                viewBox="0 0 24 24"
+                fill="none"
+                xmlns="http://www.w3.org/2000/svg"
+              >
+                <rect
+                  x="5"
+                  y="10"
+                  width="14"
+                  height="10"
+                  rx="3"
+                  stroke="#fff"
+                  stroke-width="2"
+                />
+                <path
+                  d="M8 10V7C8 4.79086 9.79086 3 12 3C14.2091 3 16 4.79086 16 7V10"
+                  stroke="#fff"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                />
+                <circle cx="12" cy="15" r="1.5" fill="#fff" />
+              </svg>
+              <p id="modal-nickname">Rahasia</p>
+            </div>
+            <p id="modal-desc"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>

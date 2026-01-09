@@ -1,0 +1,47 @@
+header {
+  display: flex;
+  position: relative;
+  color: var(--white);
+
+  height: 100vh;
+  img {
+    object-fit: cover;
+    object-position: 50%;
+  }
+  .title {
+    position: absolute;
+    bottom: 10%;
+    left: 5%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    gap: 1.1em;
+
+    text-shadow: var(--text-shadow);
+    h1 {
+      font-size: 2em;
+      font-weight: 800;
+    }
+    h2 {
+      font-size: 1.25em;
+      font-weight: 500;
+    }
+    a {
+      margin-top: 1em;
+      outline: none;
+      border: none;
+      padding: 0.6em 1.5em;
+      background-color: var(--secondary);
+      border-radius: 20px;
+      font-weight: 500;
+      letter-spacing: 0.5px;
+      cursor: pointer;
+
+      transition: 0.2s;
+      &:hover {
+        background-color: var(--dark-secondary);
+      }
+    }
+  }
+}
