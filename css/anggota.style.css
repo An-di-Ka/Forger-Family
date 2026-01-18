@@ -82,19 +82,15 @@
   }
 }
 
-@media screen and (max-width: 900px) {
-  .anggota .card-container {
-    flex-wrap: wrap;
-  }
-}
-
 /* MODAL----------- */
+
 .modal-overlay {
   position: fixed;
   top: 0;
   left: 0;
-  width: 100%;
+  width: 100vw;
   height: 100vh;
+  padding: 1em;
   background: rgba(0, 0, 0, 0.5);
   backdrop-filter: blur(5px);
   display: none;
@@ -142,7 +138,7 @@
       padding-right: 1em;
       padding-left: 1em;
       padding-bottom: 1em;
-      width: 25rcap;
+      max-width: 25rcap;
       line-height: 1.5;
       color: var(--primary);
       h2 {
@@ -176,5 +172,30 @@
   to {
     transform: scale(1);
     opacity: 1;
+  }
+}
+
+@media screen and (max-width: 900px) {
+  .anggota .card-container {
+    flex-wrap: wrap;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .modal-overlay .modal-content {
+    height: auto;
+    width: 100%;
+    margin-block: auto;
+    margin-inline: 2em;
+    flex-direction: column;
+    img {
+      width: 100%;
+      aspect-ratio: 2/2;
+      object-fit: cover;
+      border-top-left-radius: inherit;
+      border-top-right-radius: inherit;
+      border-bottom-left-radius: 0;
+      border-bottom-right-radius: 0;
+    }
   }
 }
