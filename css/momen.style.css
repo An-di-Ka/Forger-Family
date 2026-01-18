@@ -1,7 +1,7 @@
 .momen {
   text-shadow: var(--text-shadow);
   color: var(--dark-primary);
-  padding: 5em 0em 3em;
+  padding: 5em 2em 3em;
   & > h1 {
     font-size: 1.75em;
     font-weight: 800;
@@ -16,7 +16,7 @@
 }
 
 .momen .card-container {
-  width: min(90%, 1400px);
+  width: min(100%, 1400px);
   margin-inline: auto;
   display: grid;
   grid-template-columns: repeat(2, 1fr);
